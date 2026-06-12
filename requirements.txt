@@ -1,0 +1,23 @@
+# LLM & AI Frameworks
+langchain==0.1.12
+openai==1.14.1
+llama-index
+
+# Backend
+fastapi==0.109.2
+uvicorn==0.27.0.post1
+
+# Database
+sqlalchemy==2.0.27
+
+# Logging
+loguru==0.7.2
+
+# Task Scheduling
+apscheduler==3.10.4
+
+# CLI
+typer==0.9.0
+
+# Streamlit UI
+streamlit==1.31.1

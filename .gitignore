@@ -1,0 +1,5 @@
+.env
+water_tracker.db
+__pycache__/
+.vscode/
+*.log
