@@ -155,17 +155,20 @@ http://127.0.0.1:8000/docs
 ## 📸 Application Screens
 
 ### 🏠 Home Page
+![Home Page](assets/homepage.jpeg)
 - Welcome screen
 - Project overview
 - Quick navigation
 
 ### 📊 Dashboard
+![Dashboard](assets/dashboard.jpeg)
 - Current intake tracking
 - Goal monitoring
 - Progress percentage
 - AI hydration analysis
 
 ### 📚 History Page
+![History Page](assets/history.jpeg)
 - Water intake records
 - Historical data visualization
 - User-specific tracking
